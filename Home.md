@@ -1,9 +1,9 @@
 # Learner Portfolio
 The Learner Portfolio of Pärtel Erich Kaukver.
 
-Below are all files (tasks? projects? assignments?) sorted into their respective months and school years in which they were completed.
+Below are all assignments sorted into their respective months and school years in which they were completed.
 
-For a list of all files compiled into a single list, refer to this page _**(insert page link here)**_
+For a list of all assignments compiled into a single list, refer to this [page](https://github.com/PartelKaukver/LearnerPortfolio/wiki/Everthing)
 
 ## 2024-5 | **DP1**
 * September
