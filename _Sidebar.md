@@ -3,7 +3,7 @@
 
 ## 2024-5
 * [September](https://github.com/PartelKaukver/LearnerPortfolio/wiki/September-2024)
-* October
+* [October](https://github.com/PartelKaukver/LearnerPortfolio/wiki/October-2024)
 * November
 * December
 * January
