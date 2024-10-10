@@ -2,7 +2,7 @@
 > [To Everything](https://github.com/PartelKaukver/LearnerPortfolio/wiki/Everything)
 
 ## 2024-5
-* [September](https://github.com/PartelKaukver/LearnerPortfolio/wiki/September-2024%E2%80%905)
+* [September](https://github.com/PartelKaukver/LearnerPortfolio/wiki/September-2024)
 * October
 * November
 * December
