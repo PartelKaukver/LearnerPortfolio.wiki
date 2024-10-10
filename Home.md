@@ -6,7 +6,7 @@ Below are all assignments sorted into their respective months and school years i
 For a list of all assignments compiled into a single list, refer to this [page](https://github.com/PartelKaukver/LearnerPortfolio/wiki/Everything).
 
 ## 2024-5 | **DP1**
-* [September](https://github.com/PartelKaukver/LearnerPortfolio/wiki/September-2024%E2%80%905)
+* [September](https://github.com/PartelKaukver/LearnerPortfolio/wiki/September-2024)
 * October
 * November
 * December
