@@ -7,7 +7,7 @@ For a list of all assignments compiled into a single list, refer to this [page](
 
 ## 2024-5 | **DP1**
 * [September](https://github.com/PartelKaukver/LearnerPortfolio/wiki/September-2024)
-* October
+* [October](https://github.com/PartelKaukver/LearnerPortfolio/wiki/October-2024)
 * November
 * December
 * January
