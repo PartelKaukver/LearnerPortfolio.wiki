@@ -9,3 +9,4 @@ A list of every single assignment, sorted by date of completion.
 5. [Gender Equality TED Talk Questions | 17.10.2024](https://docs.google.com/document/d/1I-B4CbxTUDs9hrwC9CSuLXzhh0TxZGu34LbBk_QIaeQ/edit)
 6. [Magazine covers | 29.10.2024](https://docs.google.com/document/d/1gm0DVnHB14Wq3SRWifFYvVkzVSlFKmLb/edit)
 7. [Non-literary glossary | 29.10.2024](https://docs.google.com/document/d/1cK2mu2gSQyi6atjQZbrjM9bzF4QpPC_t/edit)
+8. ["Why I Want a Wife" Questions  | 6.11.2024](https://docs.google.com/document/d/1x3fKDr8auJ-DMcIDFynEIuadZBrk-1PzJL4dXP2se50/edit)
