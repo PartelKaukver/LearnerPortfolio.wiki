@@ -9,7 +9,7 @@
 * January
 * February
 * March
-* April
+* [April](https://github.com/PartelKaukver/LearnerPortfolio/wiki/April-2025)
 * May
 * June
 ## 2025-6
